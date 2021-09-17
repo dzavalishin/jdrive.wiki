@@ -5,8 +5,11 @@ Welcome to the jdrive wiki!
 
 [[TileHilight]]
 
+# Docs
 
+https://github.com/OpenTTD/grfcodec/blob/master/docs/grf.txt
 
 # Related resources
 
 [[TTD Patch]]
+
